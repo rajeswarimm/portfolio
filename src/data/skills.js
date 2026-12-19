@@ -1,24 +1,25 @@
 import {
-  FiCode,
+  FiLayout,
   FiLayers,
   FiGlobe,
-  FiCheckSquare,
   FiTool,
+  FiDatabase,
+  FiCheckCircle,
 } from "react-icons/fi";
 
 const skills = [
   {
     key: "frontend",
-    label: "Frontend",
-    icon: FiCode,
+    label: "Frontend Development",
+    icon: FiLayout,
     items: [
       "React.js",
-      "JavaScript ES6+",
+      "JavaScript (ES6+)",
       "HTML5",
       "CSS3",
       "Bootstrap",
       "Tailwind CSS",
-      "Responsive Design",
+      "Material UI",
     ],
   },
   {
@@ -27,39 +28,49 @@ const skills = [
     icon: FiLayers,
     items: [
       "Functional Components",
-      "React Hooks",
       "Reusable Components",
+      "React Hooks",
+      "Props",
       "State Management",
+      "React Router & Redux (Basic / Learning)",
     ],
   },
   {
     key: "apis",
-    label: "APIs",
+    label: "API Integration",
     icon: FiGlobe,
+    items: ["REST API", "JSON", "Fetch API"],
+  },
+  {
+    key: "tools-deployment",
+    label: "Tools & Deployment",
+    icon: FiTool,
     items: [
-      "REST API Integration",
-      "JSON",
+      "Git",
+      "GitHub",
+      "Chrome DevTools",
+      "npm",
+      "Vite",
+      "cPanel",
+      "Web Server Deployment",
+      "Vercel",
     ],
   },
   {
+    key: "basic",
+    label: "Basic Knowledge",
+    icon: FiDatabase,
+    items: ["SQL", "MySQL", "PHP"],
+  },
+  {
     key: "testing",
-    label: "Testing",
-    icon: FiCheckSquare,
+    label: "Software Testing",
+    icon: FiCheckCircle,
     items: [
       "Functional Testing",
       "Regression Testing",
       "Robot Framework",
       "Python",
-    ],
-  },
-  {
-    key: "tools",
-    label: "Tools",
-    icon: FiTool,
-    items: [
-      "Git",
-      "GitHub",
-      "Visual Studio Code",
     ],
   },
 ];

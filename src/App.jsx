@@ -14,9 +14,9 @@ export default function App() {
       <main>
         <Home />
         <About />
-        <Education />
         <Projects />
         <Skills />
+        <Education />
         <Contact />
       </main>
       <footer className="site-footer">

@@ -86,7 +86,7 @@ export default function Contact() {
       <div className="contact-inner">
         <h2 className="section-title contact-title">Let&apos;s Connect</h2>
         <p className="contact-subtitle">
-          I'm currently open to React Frontend Developer opportunities. Feel free to connect with me.
+          Open to React Frontend Developer opportunities. Let&apos;s connect!
         </p>
 
         <div className="contact-grid">

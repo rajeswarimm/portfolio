@@ -1,7 +1,8 @@
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
+import { FiLinkedin, FiMapPin } from "react-icons/fi";
 import profileImg from "../../assets/profile.webp";
-import resumePdf from "../../assets/Resume.pdf";
+import resumePdf from "../../assets/Rajeswari_MM_Front_End_Developer.pdf";
 import "./Home.css";
 
 export default function Home() {
@@ -141,6 +142,16 @@ export default function Home() {
 
       <div className="home-container">
         <div className="home-content">
+          <div className="home-meta">
+            <span className="home-open-badge">
+              <span className="home-open-dot" aria-hidden="true" />
+              Open to Work
+            </span>
+            <span className="home-location">
+              <FiMapPin size={14} aria-hidden="true" />
+              Chennai, India
+            </span>
+          </div>
           <h1 className="home-name" ref={nameRef}>
             Rajeswari MM
           </h1>
@@ -148,10 +159,10 @@ export default function Home() {
             React Frontend Developer
           </p>
           <p className="home-line" ref={lineOneRef}>
-            I&apos;m a React Front-End Developer with 1+ year of professional experience building responsive, user-friendly web interfaces.
+            I&apos;m a React Frontend Developer with 1+ years of professional experience in building responsive, user-friendly web applications using React.js, JavaScript, HTML, CSS, Bootstrap, and Tailwind CSS.
           </p>
           <p className="home-line" ref={lineTwoRef}>
-            I focus on creating clean, modern UIs using React.js, JavaScript, HTML, CSS, Bootstrap, and Tailwind CSS. I enjoy building reusable components, integrating REST APIs, and creating smooth user experiences across devices.
+            I&apos;m passionate about turning creative ideas into functional web experiences, building reusable components, integrating REST APIs, and continuously expanding my technical skills.
           </p>
 
           <div className="home-ctas" ref={ctasRef}>
@@ -166,12 +177,22 @@ export default function Home() {
             </button>
             <a
               href={resumePdf}
-              download="Rajeswari_MM_Resume.pdf"
+              download="Rajeswari_MM_Front_End_Developer.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="home-cta-btn home-cta-btn--outline"
             >
               Download Resume
+            </a>
+            <a
+              href="https://www.linkedin.com/in/rajeswari-mariappan-038043348"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="home-social-link"
+              aria-label="LinkedIn Profile (opens in a new tab)"
+              title="LinkedIn"
+            >
+              <FiLinkedin size={20} />
             </a>
           </div>
         </div>

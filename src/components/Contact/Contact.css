@@ -90,3 +90,60 @@
     grid-template-columns: 1fr 1fr;
   }
 }
+
+
+.contact-locations {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  margin: 0 auto 2.25rem;
+}
+
+.contact-locations-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #4f4447;
+}
+
+.contact-locations-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.contact-location-chip {
+  padding: 0.28rem 0.75rem;
+  border-radius: 999px;
+  background: var(--rose-tint, #fbedf0);
+  border: 1px solid rgba(231, 90, 113, 0.24);
+  color: var(--rose-deep, #b83e53);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+
+/* Layout Refinements: Consistent Max-Width & Wider 2-Column Contact Cards */
+.contact-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.contact-grid {
+  max-width: 820px;
+  margin-left: auto;
+  margin-right: auto;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+@media (max-width: 640px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
